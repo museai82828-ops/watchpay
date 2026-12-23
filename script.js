@@ -1,6 +1,6 @@
 (function () {
-  var APK_PATH = 'Dppay.apk';
-  var APK_FILENAME = 'Dppay.apk';
+  var APK_PATH = 'dppay.apk';
+  var APK_FILENAME = 'dppay.apk';
   var UTM_KEY = 'dppay_campaign_attribution';
   var CONSENT_KEY = 'dppay_cookie_consent';
   var TRACKED_PARAMS = [
